@@ -1,0 +1,6 @@
+﻿MAINTENANCE MEDICATION REFILL ORDER (SYNTHETIC RECORD)
+Date: 2024-01-10 | Patient Display ID: SYN-1001 | Prescriber: Dr. S. Rao, MD
+
+1. Metformin HCl 850mg tablet | Take 1 tablet orally BID with meals | Disp: 180 | Refills: 3
+2. Lisinopril 10mg tablet | Take 1 tablet orally once daily | Disp: 90 | Refills: 3
+3. Atorvastatin 20mg tablet | Take 1 tablet orally once daily at bedtime | Disp: 90 | Refills: 3

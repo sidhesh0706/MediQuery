@@ -1,0 +1,6 @@
+﻿PHYSICAL THERAPY DISCHARGE SUMMARY (SYNTHETIC RECORD)
+Patient Display ID: SYN-1002 | Date: 2022-08-10 | Physical Therapist: M. Torres, DPT
+
+INITIAL ASSESSMENT (2022-06-02): Patient presented with Lumbar radiculopathy score 6/10, Oswestry Disability Index (ODI) 38%.
+INTERVENTIONS: 12 sessions completed. Core stabilization, McKenzie extension exercises, pelvic tilts, hamstring/piriformis stretching, postural retraining.
+DISCHARGE STATUS: Pain improved from 6/10 to 1/10. ODI decreased to 12%. Negative straight leg raise bilaterally. Patient transitioned to independent home exercise program 4x/week.

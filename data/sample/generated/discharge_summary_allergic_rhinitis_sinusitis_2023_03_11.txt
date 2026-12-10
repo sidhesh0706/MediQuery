@@ -1,0 +1,7 @@
+﻿AMBULATORY CARE DISCHARGE SUMMARY (SYNTHETIC RECORD)
+Patient Display ID: SYN-1003 | Date: 2023-03-11 | Provider: Urgent Care Health Center
+
+PRESENTING PROBLEM: Acute maxillary facial pain, nasal purulent drainage, and headache x 10 days.
+DIAGNOSIS: Acute bacterial rhinosinusitis complicating seasonal allergic flare.
+MANAGEMENT: Prescribed Amoxicillin-Clavulanate (Augmentin) 875/125mg PO BID x 7 days. Saline nasal irrigation BID. Continued Advair and Cetirizine.
+DISCHARGE CONDITION: Stable. Symptoms expected to resolve within 48-72 hours of antibiotic initiation.

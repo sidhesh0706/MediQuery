@@ -1,0 +1,6 @@
+﻿PRESCRIPTION ORDER (SYNTHETIC RECORD)
+Date: 2023-03-11 | Patient Display ID: SYN-1003 | Prescriber: Dr. J. Miller, DO
+
+Rx: Amoxicillin and Clavulanate Potassium 875 mg / 125 mg Oral Tablet
+Sig: Take 1 tablet orally twice daily with meals for 7 days.
+Dispense: 14 tablets | Refills: 0

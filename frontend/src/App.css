@@ -1,0 +1,1000 @@
+/* ==========================================================================
+   MediQuery Clean Healthcare Design System (Reference: Product Specification)
+   Simple • Clean • Professional • WCAG AA • Pine/Teal Green Palette
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Colors */
+  --brand-teal: #0d6e5a;
+  --brand-teal-dark: #095041;
+  --brand-teal-light: #e6f4f1;
+  --brand-teal-border: #bbf0e4;
+
+  --slate-900: #111827;
+  --slate-800: #1f2937;
+  --slate-700: #374151;
+  --slate-600: #4b5563;
+  --slate-500: #6b7280;
+  --slate-400: #9ca3af;
+  --slate-300: #d1d5db;
+  --slate-200: #e5e7eb;
+  --slate-100: #f3f4f6;
+  --slate-50:  #f9fafb;
+  --white:     #ffffff;
+
+  /* Category Badges */
+  --badge-lab-bg: #e0f2fe;
+  --badge-lab-text: #0284c7;
+
+  --badge-consult-bg: #fef3c7;
+  --badge-consult-text: #b45309;
+
+  --badge-rad-bg: #f3e8ff;
+  --badge-rad-text: #7e22ce;
+
+  --badge-discharge-bg: #ffe4e6;
+  --badge-discharge-text: #be123c;
+
+  --badge-rx-bg: #dcfce7;
+  --badge-rx-text: #15803d;
+
+  /* Highlight */
+  --highlight-yellow: #fef08a;
+
+  /* Borders & Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--slate-50);
+  color: var(--slate-900);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   Shell Layout with Closable & Openable Sidebar
+   ========================================================================== */
+
+.pdf-workspace-shell {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--slate-50);
+  transition: all 200ms ease;
+}
+
+/* Sidebar Wrapper */
+.pdf-sidebar-wrapper {
+  width: 210px;
+  flex-shrink: 0;
+  background-color: var(--white);
+  border-right: 1px solid var(--slate-200);
+  min-height: 100vh;
+  transition: width 220ms cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 180ms ease,
+              transform 220ms ease;
+  overflow: hidden;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  z-index: 50;
+}
+
+/* Closed Sidebar State */
+.sidebar-is-closed .pdf-sidebar-wrapper {
+  width: 0 !important;
+  border-right: none;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Reopen Bar when Sidebar is Closed */
+.pdf-reopen-bar {
+  padding: 16px 24px 0 24px;
+}
+
+.pdf-btn-open-sidebar {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  color: var(--brand-teal);
+  padding: 6px 12px;
+  border-radius: var(--radius-lg);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 150ms ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.pdf-btn-open-sidebar:hover {
+  background: var(--brand-teal-light);
+  border-color: var(--brand-teal-border);
+}
+
+.pdf-reopen-logo-text {
+  font-weight: 700;
+  color: var(--brand-teal);
+}
+
+/* Sidebar Content Box */
+.pdf-style-sidebar {
+  width: 210px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+  box-sizing: border-box;
+}
+
+/* Sidebar Brand Row with Close Button */
+.pdf-sidebar-brand-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  padding: 0 4px;
+}
+
+.pdf-brand-logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--brand-teal);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+
+.btn-collapse-sidebar {
+  background: transparent;
+  border: none;
+  color: var(--slate-400);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 150ms ease;
+}
+
+.btn-collapse-sidebar:hover {
+  color: var(--slate-700);
+  background: var(--slate-100);
+}
+
+/* Sidebar Nav Menu */
+.pdf-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.pdf-nav-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: var(--radius-lg);
+  color: var(--slate-600);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 140ms ease;
+}
+
+.pdf-nav-item:hover {
+  background: var(--slate-100);
+  color: var(--slate-900);
+}
+
+/* Active Nav Link (Soft Mint Pill) */
+.pdf-nav-item.pdf-nav-active {
+  background-color: var(--brand-teal-light);
+  color: var(--brand-teal);
+  font-weight: 600;
+}
+
+/* Sidebar Footer (Patient Selector) */
+.pdf-sidebar-footer {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--slate-200);
+}
+
+.pdf-patient-mini-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pdf-patient-label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--slate-400);
+  letter-spacing: 0.05em;
+}
+
+.pdf-patient-select {
+  width: 100%;
+  padding: 5px 8px;
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  font-size: 11.5px;
+  color: var(--slate-700);
+  background: var(--white);
+  outline: none;
+  cursor: pointer;
+}
+
+/* Main Area */
+.pdf-main-area {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.pdf-viewport {
+  flex: 1;
+  padding: 40px 56px 64px 56px;
+}
+
+.pdf-page-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   Page 1: Ask (Clinical Query) Matching PDF Page 1
+   ========================================================================== */
+
+.pdf-patient-header-block {
+  margin-bottom: 24px;
+}
+
+.pdf-patient-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pdf-patient-heading {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--slate-900);
+  letter-spacing: -0.02em;
+}
+
+.pdf-patient-dropdown-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.pdf-patient-dropdown {
+  appearance: none;
+  background: transparent;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--slate-500);
+  cursor: pointer;
+  padding-right: 18px;
+  outline: none;
+}
+
+.pdf-dropdown-arrow {
+  position: absolute;
+  right: 2px;
+  color: var(--slate-400);
+  pointer-events: none;
+}
+
+.pdf-patient-subheading {
+  font-size: 13px;
+  color: var(--slate-500);
+  margin-top: 4px;
+}
+
+/* Query Bar Form */
+.pdf-query-bar-form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.pdf-query-input {
+  flex: 1;
+  min-width: 280px;
+  height: 42px;
+  padding: 0 16px;
+  background: var(--white);
+  border: 1px solid var(--slate-300);
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  color: var(--slate-900);
+  outline: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.pdf-query-input:focus {
+  border-color: var(--brand-teal);
+  box-shadow: 0 0 0 2px rgba(13, 110, 90, 0.15);
+}
+
+.pdf-date-select-pill {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 42px;
+  background: var(--white);
+  border: 1px solid var(--slate-300);
+  border-radius: var(--radius-lg);
+  padding: 0 10px 0 12px;
+}
+
+.pdf-select-label {
+  font-size: 13px;
+  color: var(--slate-500);
+  margin-right: 4px;
+}
+
+.pdf-year-select {
+  appearance: none;
+  background: transparent;
+  border: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--slate-800);
+  cursor: pointer;
+  padding-right: 14px;
+  outline: none;
+}
+
+.pdf-select-chevron {
+  position: absolute;
+  right: 8px;
+  color: var(--slate-400);
+  pointer-events: none;
+}
+
+.pdf-btn-ask {
+  height: 42px;
+  padding: 0 24px;
+  background: var(--brand-teal);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.pdf-btn-ask:hover {
+  background: var(--brand-teal-dark);
+}
+
+.pdf-btn-ask:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Suggestions row */
+.pdf-suggested-chips-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.pdf-suggested-label {
+  font-size: 12px;
+  color: var(--slate-400);
+}
+
+.pdf-suggested-chip {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  color: var(--slate-600);
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 140ms ease;
+}
+
+.pdf-suggested-chip:hover {
+  border-color: var(--brand-teal);
+  color: var(--brand-teal);
+  background: var(--brand-teal-light);
+}
+
+/* AI Summary Card */
+.pdf-summary-card {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.pdf-summary-badge {
+  display: inline-block;
+  background: #eff6ff;
+  color: #3b82f6;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  margin-bottom: 14px;
+}
+
+.pdf-summary-text {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--slate-800);
+  margin-bottom: 16px;
+}
+
+.pdf-citations-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pdf-citation-pill {
+  background: var(--brand-teal-light);
+  color: var(--brand-teal);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  border: none;
+  cursor: pointer;
+  transition: opacity 140ms ease;
+}
+
+.pdf-citation-pill:hover {
+  opacity: 0.85;
+}
+
+/* VERBATIM FROM RECORDS Section */
+.pdf-verbatim-section {
+  margin-top: 28px;
+}
+
+.pdf-verbatim-header {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--slate-500);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.pdf-verbatim-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pdf-verbatim-card {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.pdf-verbatim-card:hover {
+  border-color: var(--slate-300);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.pdf-verbatim-top-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.pdf-verbatim-source {
+  font-size: 12px;
+  color: var(--slate-500);
+  font-weight: 500;
+}
+
+.pdf-verbatim-date {
+  font-size: 12px;
+  color: var(--slate-500);
+}
+
+.pdf-verbatim-content {
+  font-size: 14px;
+  color: var(--slate-800);
+  line-height: 1.5;
+}
+
+.pdf-highlight-mark {
+  background-color: var(--highlight-yellow);
+  color: var(--slate-900);
+  padding: 1px 4px;
+  border-radius: 2px;
+  font-weight: 600;
+}
+
+.pdf-export-action-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.pdf-btn-download-report {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  color: var(--slate-700);
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 140ms ease;
+}
+
+.pdf-btn-download-report:hover {
+  background: var(--slate-100);
+  color: var(--slate-900);
+}
+
+.pdf-footer-disclaimer {
+  font-size: 12px;
+  color: var(--slate-500);
+  margin-top: 32px;
+  line-height: 1.5;
+}
+
+/* Policy Refusal Card */
+.pdf-refusal-card {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-xl);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.pdf-refusal-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #991b1b;
+}
+
+.pdf-refusal-body {
+  font-size: 13px;
+  color: #b91c1c;
+  margin-top: 4px;
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   Page 2: Timeline Matching PDF Page 2
+   ========================================================================== */
+
+.pdf-timeline-header-block {
+  margin-bottom: 20px;
+}
+
+.pdf-page-heading {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--slate-900);
+  letter-spacing: -0.02em;
+}
+
+.pdf-timeline-subheading-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--slate-500);
+  margin-top: 4px;
+}
+
+.pdf-btn-toggle-sort {
+  background: transparent;
+  border: none;
+  color: var(--slate-600);
+  font-size: 13px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 4px;
+}
+
+.pdf-btn-toggle-sort:hover {
+  color: var(--brand-teal);
+}
+
+/* Filter Tabs */
+.pdf-filter-pills-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.pdf-filter-pill {
+  background: var(--white);
+  border: 1px solid var(--slate-300);
+  color: var(--slate-700);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 16px;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 140ms ease;
+}
+
+.pdf-filter-pill:hover {
+  background: var(--slate-100);
+}
+
+.pdf-filter-pill.pdf-filter-pill-active {
+  background: var(--slate-900);
+  color: var(--white);
+  border-color: var(--slate-900);
+  font-weight: 600;
+}
+
+/* Chronological Timeline Entries */
+.pdf-timeline-stream {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.pdf-year-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.pdf-year-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--slate-500);
+  margin-bottom: 12px;
+}
+
+.pdf-timeline-entries-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pdf-timeline-row-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  cursor: pointer;
+}
+
+.pdf-timeline-date-col {
+  width: 72px;
+  padding-top: 18px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--slate-600);
+  text-align: left;
+  flex-shrink: 0;
+}
+
+.pdf-timeline-card-box {
+  flex: 1;
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  padding: 16px 20px;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.pdf-timeline-card-box:hover {
+  border-color: var(--slate-300);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.pdf-timeline-card-badge-line {
+  margin-bottom: 4px;
+}
+
+.pdf-type-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.pdf-badge-lab {
+  background: var(--badge-lab-bg);
+  color: var(--badge-lab-text);
+}
+
+.pdf-badge-consult {
+  background: var(--badge-consult-bg);
+  color: var(--badge-consult-text);
+}
+
+.pdf-badge-rad {
+  background: var(--badge-rad-bg);
+  color: var(--badge-rad-text);
+}
+
+.pdf-badge-discharge {
+  background: var(--badge-discharge-bg);
+  color: var(--badge-discharge-text);
+}
+
+.pdf-badge-rx {
+  background: var(--badge-rx-bg);
+  color: var(--badge-rx-text);
+}
+
+.pdf-badge-other {
+  background: var(--slate-100);
+  color: var(--slate-700);
+}
+
+.pdf-timeline-card-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--slate-900);
+  margin-bottom: 2px;
+}
+
+.pdf-timeline-card-meta {
+  font-size: 12px;
+  color: var(--slate-500);
+}
+
+/* ==========================================================================
+   Page 3: Documents Matching PDF Page 3
+   ========================================================================== */
+
+.pdf-documents-header-block {
+  margin-bottom: 24px;
+}
+
+.pdf-documents-subheading {
+  font-size: 13px;
+  color: var(--slate-500);
+  margin-top: 4px;
+}
+
+/* Dropzone */
+.pdf-dropzone-box {
+  border: 1.5px dashed var(--slate-400);
+  border-radius: var(--radius-xl);
+  background: var(--white);
+  padding: 36px 20px;
+  text-align: center;
+  cursor: pointer;
+  margin-bottom: 24px;
+  transition: all 150ms ease;
+}
+
+.pdf-dropzone-box:hover,
+.pdf-dropzone-box.pdf-dropzone-active {
+  border-color: var(--brand-teal);
+  background: var(--brand-teal-light);
+}
+
+.pdf-dropzone-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--slate-900);
+}
+
+.pdf-dropzone-sub {
+  font-size: 13px;
+  color: var(--slate-500);
+  margin: 6px 0 16px 0;
+}
+
+.pdf-btn-choose-files {
+  background: var(--brand-teal);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-lg);
+  padding: 8px 22px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.pdf-btn-choose-files:hover {
+  background: var(--brand-teal-dark);
+}
+
+.pdf-toast-banner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #15803d;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  font-size: 12.5px;
+  margin-bottom: 16px;
+}
+
+/* Documents Table */
+.pdf-documents-table-wrapper {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.pdf-documents-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.pdf-documents-table th {
+  padding: 12px 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--slate-500);
+  border-bottom: 1px solid var(--slate-200);
+  background: var(--white);
+}
+
+.pdf-tr-document {
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+.pdf-tr-document:hover {
+  background: var(--slate-50);
+}
+
+.pdf-documents-table td {
+  padding: 14px 20px;
+  font-size: 13.5px;
+  border-bottom: 1px solid var(--slate-100);
+}
+
+.pdf-tr-document:last-child td {
+  border-bottom: none;
+}
+
+.pdf-file-name {
+  color: var(--slate-900);
+  font-weight: 500;
+}
+
+.pdf-td-type {
+  color: var(--slate-600);
+}
+
+.pdf-td-date {
+  color: var(--slate-600);
+}
+
+/* Status Badges */
+.pdf-status-pill {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 9999px;
+}
+
+.pdf-status-indexed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.pdf-status-ocr {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.pdf-status-failed {
+  background: #fee2e2;
+  color: #b91c1c;
+  cursor: pointer;
+}
+
+/* Back Button */
+.pdf-btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  color: var(--slate-600);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 4px 0;
+  transition: color 140ms ease;
+}
+
+.pdf-btn-back:hover {
+  color: var(--brand-teal);
+}
+
+.pdf-empty-card {
+  padding: 32px;
+  text-align: center;
+  background: var(--white);
+  border: 1px dashed var(--slate-200);
+  border-radius: var(--radius-xl);
+  color: var(--slate-500);
+  font-size: 13.5px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .pdf-viewport {
+    padding: 20px 16px 40px 16px;
+  }
+
+  .pdf-sidebar-wrapper {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+  }
+
+  .pdf-query-bar-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pdf-btn-ask {
+    width: 100%;
+  }
+
+  .pdf-timeline-row-item {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .pdf-timeline-date-col {
+    padding-top: 0;
+  }
+}

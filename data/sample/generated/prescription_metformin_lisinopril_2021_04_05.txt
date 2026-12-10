@@ -1,0 +1,10 @@
+﻿OUTPATIENT PRESCRIPTION ORDER (SYNTHETIC RECORD)
+Date: 2021-04-05 | Patient Display ID: SYN-1001 | Prescriber: Dr. R. Adams, MD (NPI: SYN99281)
+
+Rx 1: Metformin Hydrochloride 850 mg Oral Tablet
+Sig: Take 1 tablet orally twice daily with meals.
+Dispense: 60 tablets | Refills: 3
+
+Rx 2: Lisinopril 10 mg Oral Tablet
+Sig: Take 1 tablet orally once daily in morning.
+Dispense: 30 tablets | Refills: 5

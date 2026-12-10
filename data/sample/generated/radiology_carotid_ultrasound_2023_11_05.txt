@@ -1,0 +1,19 @@
+﻿DUPLEX ULTRASOUND OF EXTRACRANIAL CAROTID ARTERIES (SYNTHETIC RECORD)
+Patient Display ID: SYN-1001 | Date: 2023-11-05 | Interpreting Radiologist: Dr. N. Cho, MD
+
+INDICATION: Screening for carotid atherosclerosis in patient with vascular risk factors.
+
+FINDINGS:
+RIGHT CAROTID:
+- Peak systolic velocity (PSV) in Common Carotid Artery (CCA): 78 cm/s
+- Internal Carotid Artery (ICA) PSV: 82 cm/s (ICA/CCA ratio: 1.05)
+- Minimal intimal-medial thickening without hemodynamically significant stenosis (< 20% diameter reduction).
+
+LEFT CAROTID:
+- CCA PSV: 74 cm/s
+- ICA PSV: 88 cm/s (ICA/CCA ratio: 1.19)
+- Mild calcified plaque at the carotid bifurcation without significant stenosis (< 25%).
+- Vertebral arteries: Antegrade flow bilaterally.
+
+IMPRESSION:
+Mild bilateral non-hemodynamically significant carotid atherosclerotic disease (< 30% stenosis).

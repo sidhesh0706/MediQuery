@@ -1,0 +1,13 @@
+﻿LIPID PANEL & RENAL FUNCTION (SYNTHETIC RECORD)
+Patient Display ID: SYN-1001 | Date: 2023-01-20 | Lab: ST. JUDE CLINICAL LAB
+
+Total Cholesterol: 164 mg/dL (Desirable < 200)
+Triglycerides: 138 mg/dL (Normal < 150)
+HDL Cholesterol: 46 mg/dL (Normal > 40)
+LDL Cholesterol: 90 mg/dL (Optimal < 100, down from 141 mg/dL)
+
+Serum Creatinine: 0.92 mg/dL
+HbA1c: 6.8 %
+
+SUMMARY:
+Significant improvement in LDL cholesterol following initiation of Atorvastatin 20mg. HbA1c stable at 6.8% on Metformin 850mg BID.

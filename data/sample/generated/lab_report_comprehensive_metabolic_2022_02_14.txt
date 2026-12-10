@@ -1,0 +1,19 @@
+﻿COMPREHENSIVE METABOLIC PANEL & LIPID PANEL (SYNTHETIC RECORD)
+Patient Display ID: SYN-1001 | Date of Service: 2022-02-14 | Laboratory ID: LAB-5541
+
+Sodium: 140 mmol/L (135 - 145)
+Potassium: 4.4 mmol/L (3.5 - 5.0)
+Chloride: 102 mmol/L (96 - 106)
+BUN: 16 mg/dL (7 - 20)
+Serum Creatinine: 0.95 mg/dL (0.70 - 1.30)
+eGFR: 88 mL/min/1.73m2 (> 60)
+ALT (SGPT): 24 U/L (7 - 56)
+AST (SGOT): 21 U/L (10 - 40)
+
+LIPID PROFILE:
+Total Cholesterol: 218 mg/dL (High, Desirable < 200)
+Triglycerides: 175 mg/dL (High, Desirable < 150)
+HDL Cholesterol: 42 mg/dL (Desirable > 40)
+LDL Cholesterol (calculated): 141 mg/dL (Elevated, Desirable < 100)
+
+HbA1c: 7.1 % (Improved from 8.4%)

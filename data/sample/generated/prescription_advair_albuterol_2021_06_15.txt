@@ -1,0 +1,14 @@
+﻿OUTPATIENT PRESCRIPTION ORDER (SYNTHETIC RECORD)
+Date: 2021-06-15 | Patient Display ID: SYN-1003 | Prescriber: Dr. A. Gomez, MD
+
+Rx 1: Fluticasone propionate / Salmeterol 100/50 mcg Inhalation Powder
+Sig: Inhale 1 blister orally twice daily (morning and evening). Rinse mouth after use.
+Dispense: 1 inhaler (60 doses) | Refills: 5
+
+Rx 2: Albuterol Sulfate 90 mcg/actuation HFA Inhaler
+Sig: Inhale 2 puffs every 4 to 6 hours as needed for shortness of breath or cough.
+Dispense: 1 canister (8.5 g) | Refills: 3
+
+Rx 3: Cetirizine HCl 10 mg Oral Tablet
+Sig: Take 1 tablet orally once daily in evening.
+Dispense: 90 tablets | Refills: 3

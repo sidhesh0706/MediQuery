@@ -1,0 +1,14 @@
+﻿ANNUAL COMPREHENSIVE WELLNESS VISIT (SYNTHETIC RECORD)
+Patient Display ID: SYN-1001 | Date: 2023-06-18 | Provider: Dr. S. Rao, MD
+
+HISTORY & ROS:
+Patient reports feeling well. Adherent to medications: Metformin 850mg BID, Lisinopril 10mg daily, Atorvastatin 20mg daily. No episodes of chest pain, shortness of breath, or hypoglycemia. Walking 30 minutes 4 times weekly.
+
+VITALS: BP 122/76 mmHg | Pulse 70 bpm | Weight 82.1 kg (down 2.4 kg from 2021).
+EYE EXAM: Dilated retinal exam performed off-site in March 2023 showed no diabetic retinopathy.
+FOOT EXAM: Normal visual inspection, no calluses or ulcers, normal vibration and pinprick sensation.
+
+PLAN:
+1. Excellent blood pressure and glycemic control.
+2. Continue existing medication regimen unchanged.
+3. Routine annual lab screening ordered for November 2023.

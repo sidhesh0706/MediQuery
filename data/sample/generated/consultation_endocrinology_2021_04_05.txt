@@ -1,0 +1,17 @@
+﻿ENDOCRINOLOGY CLINIC CONSULTATION NOTE (SYNTHETIC RECORD)
+Patient Display ID: SYN-1001 | Date: 2021-04-05 | Clinician: Dr. R. Adams, MD
+
+REASON FOR CONSULT: Type 2 Diabetes follow-up following elevated HbA1c (8.4%).
+HISTORY OF PRESENT ILLNESS: Patient reports fair compliance with diet. Denies hypoglycemic episodes, polyuria, polydipsia, or neuropathic symptoms in feet.
+CURRENT MEDICATIONS:
+- Metformin 500mg PO twice daily with meals
+- Lisinopril 10mg PO daily for hypertension
+
+PHYSICAL EXAMINATION:
+BP: 134/82 mmHg | HR: 72 bpm | Weight: 84.5 kg | BMI: 28.2
+Extremities: Normal monofilament sensation bilaterally. Peripheral pulses 2+ intact.
+
+ASSESSMENT AND PLAN:
+1. Suboptimally controlled Type 2 Diabetes mellitus.
+2. Increasing Metformin dose from 500mg BID to 850mg BID.
+3. Repeat HbA1c in 3 months. Emphasized low glycemic index dietary intake.

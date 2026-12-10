@@ -1,0 +1,73 @@
+version: '3.8'
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: mediquery-db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-mediquery}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mediquery_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-mediquery_db}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./backend/src/db/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-mediquery} -d ${POSTGRES_DB:-mediquery_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  ai-service:
+    build:
+      context: ./ai-service
+      dockerfile: Dockerfile
+    container_name: mediquery-ai-service
+    environment:
+      PORT: 8000
+      DATABASE_URL: postgresql://${POSTGRES_USER:-mediquery}:${POSTGRES_PASSWORD:-mediquery_pass}@db:5432/${POSTGRES_DB:-mediquery_db}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      EMBEDDING_MODEL_NAME: ${EMBEDDING_MODEL_NAME:-sentence-transformers/all-MiniLM-L6-v2}
+    volumes:
+      - ./data/uploads:/data/uploads
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: mediquery-backend
+    environment:
+      PORT: 5000
+      NODE_ENV: production
+      JWT_SECRET: ${JWT_SECRET:-dev_jwt_secret_mediquery_college_proj_2026}
+      DATABASE_URL: postgresql://${POSTGRES_USER:-mediquery}:${POSTGRES_PASSWORD:-mediquery_pass}@db:5432/${POSTGRES_DB:-mediquery_db}
+      AI_SERVICE_URL: http://ai-service:8000
+      UPLOAD_DIR: /data/uploads
+    volumes:
+      - ./data/uploads:/data/uploads
+    ports:
+      - "127.0.0.1:5000:5000"
+    depends_on:
+      db:
+        condition: service_healthy
+      ai-service:
+        condition: service_started
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: mediquery-frontend
+    ports:
+      - "127.0.0.1:3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:

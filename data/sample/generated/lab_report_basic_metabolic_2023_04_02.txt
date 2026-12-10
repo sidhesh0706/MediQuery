@@ -1,0 +1,12 @@
+﻿LABORATORY REPORT - RENAL FUNCTION & BLOOD COUNT (SYNTHETIC RECORD)
+Patient Display ID: SYN-1002 | Date: 2023-04-02
+
+Hemoglobin: 14.1 g/dL (13.5 - 17.5)
+Hematocrit: 42.0 % (41 - 50)
+WBC: 6.2 x10^3/uL (4.5 - 11.0)
+Platelets: 235 x10^3/uL (150 - 450)
+BUN: 14 mg/dL (7 - 20)
+Creatinine: 0.88 mg/dL (0.6 - 1.2)
+eGFR: 92 mL/min/1.73m2
+
+Remarks: Renal function and complete blood count within normal physiological limits.

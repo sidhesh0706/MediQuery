@@ -1,0 +1,6 @@
+﻿OUTPATIENT PRESCRIPTION ORDER (SYNTHETIC RECORD)
+Date: 2022-03-02 | Patient Display ID: SYN-1001 | Prescriber: Dr. E. Martinez, MD
+
+Rx: Atorvastatin Calcium 20 mg Oral Tablet
+Sig: Take 1 tablet orally once daily at bedtime.
+Dispense: 90 tablets | Refills: 3

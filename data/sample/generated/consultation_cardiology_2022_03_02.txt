@@ -1,0 +1,12 @@
+﻿CARDIOLOGY CONSULTATION (SYNTHETIC RECORD)
+Patient Display ID: SYN-1001 | Date: 2022-03-02 | Clinician: Dr. E. Martinez, MD
+
+INDICATION: Cardiovascular risk stratification with diabetes, mild hyperlipidemia (LDL 141 mg/dL), and hypertension.
+REVIEW OF SYSTEMS: Denies chest pain, exertional dyspnea, orthopnea, palpitations, or syncope.
+EXAM: BP 128/78 mmHg, HR 68 bpm regular. S1/S2 present, no murmurs, rubs, or gallops. No peripheral edema.
+
+ASSESSMENT & PLAN:
+1. ASCVD Risk reduction indicated given combined diabetes and hyperlipidemia.
+2. Initiating moderate-intensity statin therapy: Atorvastatin 20mg PO daily at bedtime.
+3. Continue Lisinopril 10mg daily. Continue Metformin 850mg BID.
+4. Target LDL reduction >= 30-49%.

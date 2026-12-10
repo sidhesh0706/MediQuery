@@ -1,0 +1,15 @@
+﻿ORTHOPEDIC SPINE CONSULTATION (SYNTHETIC RECORD)
+Patient Display ID: SYN-1002 | Date: 2022-05-12 | Clinician: Dr. T. Jenkins, MD
+
+CHIEF COMPLAINT: Low back pain radiating into right posterolateral thigh for 4 months.
+HISTORY: 64-year-old patient notes gradual onset after lifting heavy garden soil. Pain rated 6/10, worsening with prolonged sitting or flexion. Denies bowel or bladder dysfunction, lower extremity weakness, or saddle anesthesia.
+
+PHYSICAL EXAM:
+Gait: Steady, non-antalgic.
+Lumbar Spine: Tenderness to palpation over L4-L5 and L5-S1 paraspinal region. Range of motion limited on forward flexion to 45 degrees.
+Neurological: Motor strength 5/5 in all lower extremity muscle groups bilaterally (L2-S1). Sensation intact to light touch. Straight leg raise test positive on the right at 50 degrees, negative on the left. Patellar and Achilles reflexes 2+ symmetrical.
+
+RECOMMENDATION:
+1. Lumbar Spine MRI ordered.
+2. Physical therapy twice weekly for 6 weeks focusing on core stability.
+3. Prescribed Meloxicam 15mg PO daily with food.

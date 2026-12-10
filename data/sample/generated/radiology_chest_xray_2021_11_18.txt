@@ -1,0 +1,13 @@
+﻿DEPARTMENT OF RADIOLOGY - CHEST 2-VIEW (PA AND LATERAL) (SYNTHETIC RECORD)
+Patient Display ID: SYN-1001 | Exam Date: 2021-11-18 | Radiologist: Dr. H. Vance, MD
+
+CLINICAL INDICATION: Non-productive cough for 2 weeks, afebrile, evaluating for pulmonary consolidation.
+
+FINDINGS:
+LUNGS: Lung fields are clear of focal consolidation, effusion, or pneumothorax. Bronchovascular markings are within normal limits.
+HEART & MEDIASTINUM: Cardiac silhouette is normal in size and contour. Mediastinal and hilar contours are unremarkable.
+BONES & SOFT TISSUES: Thoracic cage intact without osseous lesions.
+
+IMPRESSION:
+1. No acute cardiopulmonary abnormality.
+2. Clear lung fields without pneumonia or pulmonary edema.

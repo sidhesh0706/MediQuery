@@ -1,0 +1,6 @@
+﻿ORTHOPEDIC SPINE 18-MONTH FOLLOW-UP (SYNTHETIC RECORD)
+Patient Display ID: SYN-1002 | Date: 2023-10-14 | Clinician: Dr. T. Jenkins, MD
+
+STATUS: Patient reports low back pain remains well-managed with home exercises. No radicular symptoms down either leg. No longer requiring daily Meloxicam; uses occasional acetaminophen for post-activity stiffness.
+NEUROLOGICAL: Motor strength 5/5 lower extremities. Sensation intact. DTRs 2+ symmetrical.
+PLAN: Continue conservative home program. Return PRN recurrence of symptoms.

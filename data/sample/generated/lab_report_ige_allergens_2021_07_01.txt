@@ -1,0 +1,15 @@
+﻿ALLERGEN SPECIFIC IGE BLOOD TEST (SYNTHETIC RECORD)
+Patient Display ID: SYN-1003 | Date: 2021-07-01 | Lab: ALLERGY LAB DIAGNOSTICS
+
+Total Serum IgE: 320 kU/L (Elevated, Reference: < 100 kU/L)
+
+SPECIFIC ALLERGEN PANEL:
+- Timothy Grass Pollen: 18.4 kUA/L (Class 4, Strong Positive)
+- Birch Tree Pollen: 8.9 kUA/L (Class 3, Moderate Positive)
+- Dust Mite (D. pteronyssinus): 12.1 kUA/L (Class 3, Moderate Positive)
+- Cat Dander: 0.15 kUA/L (Class 0, Negative)
+- Dog Dander: 0.20 kUA/L (Class 0, Negative)
+- Alternaria alternata (Mold): 0.10 kUA/L (Class 0, Negative)
+
+INTERPRETATION:
+Marked sensitization to grass pollen, tree pollen, and house dust mites, correlating with seasonal and nocturnal asthma exacerbations.

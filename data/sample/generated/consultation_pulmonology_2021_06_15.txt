@@ -1,0 +1,16 @@
+﻿PULMONOLOGY AND ALLERGY EVALUATION (SYNTHETIC RECORD)
+Patient Display ID: SYN-1003 | Date: 2021-06-15 | Clinician: Dr. A. Gomez, MD
+
+CHIEF COMPLAINT: Frequent nocturnal coughing and wheezing during spring/summer.
+SPIROMETRY RESULTS:
+- FEV1: 2.10 L (70% predicted)
+- FVC: 3.25 L (86% predicted)
+- FEV1/FVC ratio: 0.65 (Significant obstructive pattern)
+Post-bronchodilator (albuterol 4 puffs):
+- FEV1 increased to 2.48 L (18% improvement, positive reversibility)
+
+DIAGNOSIS: Moderate persistent allergic asthma.
+PLAN:
+1. Start Fluticasone propionate / Salmeterol (Advair Diskus) 100/50 mcg 1 inhalation BID.
+2. Albuterol HFA inhaler 90 mcg 2 puffs Q4H PRN acute symptoms.
+3. Cetirizine 10mg PO daily for allergic rhinitis.

@@ -1,0 +1,10 @@
+﻿OUTPATIENT PRESCRIPTION (SYNTHETIC RECORD)
+Date: 2022-05-28 | Patient Display ID: SYN-1002 | Prescriber: Dr. T. Jenkins, MD
+
+Rx 1: Meloxicam 15 mg Oral Tablet
+Sig: Take 1 tablet orally once daily with food.
+Dispense: 30 tablets | Refills: 2
+
+Rx 2: Omeprazole 20 mg Delayed-Release Oral Capsule
+Sig: Take 1 capsule orally once daily 30 minutes before breakfast for GI mucosal protection.
+Dispense: 30 capsules | Refills: 2

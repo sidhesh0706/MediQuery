@@ -1,0 +1,10 @@
+﻿PULMONOLOGY FOLLOW-UP (SYNTHETIC RECORD)
+Patient Display ID: SYN-1003 | Date: 2022-09-19 | Clinician: Dr. A. Gomez, MD
+
+ASSESSMENT: Well-controlled asthma on maintenance Fluticasone/Salmeterol 100/50 mcg BID.
+Albuterol rescue inhaler usage reduced to less than once per month. Nocturnal awakenings: zero over last 6 months.
+SPIROMETRY:
+- FEV1: 2.55 L (85% predicted)
+- FEV1/FVC ratio: 0.78 (Resolved obstruction)
+
+PLAN: Continue current controller regimen. Maintain environmental dust mite allergen avoidance.

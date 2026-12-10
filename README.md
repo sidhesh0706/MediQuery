@@ -13,7 +13,7 @@ npm --prefix frontend run dev:demo
 
 Open [localhost:3000](http://localhost:3000).
 
-1. **See an answer and its evidence.** On P-0042, choose "How did HbA1c change across the recorded labs?" Click an inline citation to focus its excerpt. Select **Download PDF** to export the answer.
+1. **See an answer and its evidence.** On P-0042, choose “How did HbA1c change across the recorded labs?” Click an inline citation to focus its excerpt. Select **Download PDF** to export the answer.
 2. **Search a newly imported record.** Create a synthetic patient in the patient directory. In **Documents**, choose **Use sample lab panel**, paste synthetic text, or drop a UTF-8 TXT file (up to 32 KB). Review the extracted text and select **Save to chart**.
 3. **Follow a record through the workflow.** Choose **Ask about this record**, then **Search records**. The sample panel contains an HbA1c reading of 6.4%. Check the timeline or switch patients to see the record's chart boundaries.
 
@@ -54,4 +54,3 @@ See [the architecture notes](docs/architecture.md), [API contract](docs/api_cont
 
 
 MediQuery demonstrates historical record review using synthetic data. It has not been clinically validated.
-

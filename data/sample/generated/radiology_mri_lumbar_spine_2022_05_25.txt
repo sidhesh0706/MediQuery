@@ -1,0 +1,15 @@
+﻿MAGNETIC RESONANCE IMAGING (MRI) OF LUMBAR SPINE WITHOUT CONTRAST (SYNTHETIC RECORD)
+Patient Display ID: SYN-1002 | Date: 2022-05-25 | Radiologist: Dr. L. Chang, MD
+
+TECHNIQUE: Multiplanar multi-echo sagittal and axial T1 and T2 weighted sequences.
+
+FINDINGS:
+L1-L2, L2-L3: Normal disc height and contour. No spinal canal or neural foraminal stenosis.
+L3-L4: Mild disc desiccation with subtle circumferential disc bulge. Facet arthropathy is minimal. No canal stenosis.
+L4-L5: Moderate disc desiccation and disc height loss. Right paracentral disc protrusion measuring 3 mm, causing mild impingement upon the traversing right L5 nerve root in the lateral recess. Mild bilateral facet joint arthropathy. Mild neural foraminal narrowing on the right.
+L5-S1: Mild disc bulging without significant central canal stenosis. Bilateral neural foramina patent.
+Conus medullaris terminates normally at L1-L2.
+
+IMPRESSION:
+1. L4-L5 right paracentral disc protrusion with mild right L5 lateral recess nerve root abutment.
+2. Multilevel mild facet arthropathy without high-grade central canal stenosis.

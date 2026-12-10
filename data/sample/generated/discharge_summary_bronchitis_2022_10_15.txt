@@ -1,0 +1,17 @@
+﻿INPATIENT SHORT STAY DISCHARGE SUMMARY (SYNTHETIC RECORD)
+Patient Display ID: SYN-1001 | Admission Date: 2022-10-13 | Discharge Date: 2022-10-15
+Attending Physician: Dr. K. Patel, MD | Service: Internal Medicine
+
+ADMISSION DIAGNOSIS: Acute exacerbation of bronchitis with wheezing.
+DISCHARGE DIAGNOSIS: Resolved acute bronchitis.
+
+HOSPITAL COURSE:
+Patient presented with 4 days of fever (38.3 C), productive cough, and mild shortness of breath. Chest radiograph on admission showed no focal lobar consolidation. Treated with nebulized albuterol, short course oral prednisone (40mg tapered over 5 days), and oral Azithromycin (500mg day 1, 250mg days 2-5). Symptoms significantly improved by hospital day 2. Afebrile for > 24 hours. O2 saturation 97% on room air at discharge.
+
+DISCHARGE MEDICATIONS:
+- Complete remaining 2 days of Azithromycin 250mg daily.
+- Prednisone 20mg daily x 2 days, then stop.
+- Albuterol HFA 90 mcg inhaler: 2 puffs Q4-6H PRN wheezing.
+- Resume baseline: Metformin 850mg BID, Lisinopril 10mg daily, Atorvastatin 20mg daily.
+
+FOLLOW-UP: Primary care clinic visit scheduled in 10 days.
