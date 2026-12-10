@@ -1,8 +1,8 @@
 # MediQuery
 
-MediQuery helps clinicians find documented findings across a patient's medical history. Open a synthetic chart, ask a historical question, and follow the answer back to the supporting record. This is an academic prototype from CMR Institute of Technology for **BCS586 Mini Project Review 3**.
+MediQuery helps clinicians find documented findings across a patient's medical history. Open a synthetic chart, ask a historical question, and follow the answer back to the supporting record.
 
-## Run the judge demo
+## Run the demo
 
 Requires Node.js 20.19+ or 22.12+. The browser demo uses synthetic data and needs no Docker, database, or API key.
 
@@ -19,7 +19,7 @@ Open [localhost:3000](http://localhost:3000).
 
 The browser demo handles TXT import and local search. Demo additions are kept in tab session storage where available. Use synthetic records only.
 
-## Screenshots from Review 3
+## Screenshots
 
 ![Patient search workspace](docs/screenshots/patient-search.jpg)
 
@@ -52,11 +52,6 @@ The frontend is on [localhost:3000](http://localhost:3000). The Express API is o
 
 See [the architecture notes](docs/architecture.md), [API contract](docs/api_contract.md), and [database schema](backend/src/db/init.sql).
 
-## Team
 
-- **Sidhesh Panda** (1CR24CS179)
-- **Venkatesh B Kulkarni** (1CR24CS207)
-- **Guide:** Mrs. Lynsha Helena Pratheeba H P, Assistant Professor
-
-MediQuery is intended for historical record review using synthetic data. It is an academic prototype and has not been clinically validated.
+MediQuery demonstrates historical record review using synthetic data. It has not been clinically validated.
 
