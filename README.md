@@ -1,56 +1,44 @@
 # MediQuery
 
-MediQuery helps clinicians find documented findings across a patient's medical history. Open a synthetic chart, ask a historical question, and follow the answer back to the supporting record.
+**Search patient history and verify each answer against the source.** MediQuery brings a patient's timeline, documents, and cited answers into one workspace.
+
+![MediQuery workspace with patient navigation and chart-specific questions](docs/screenshots/patient-search.jpg)
+
+[Run the demo](#run-the-demo) � [Try the workflow](#try-the-workflow) � [Explore the architecture](#architecture)
 
 ## Run the demo
 
-Requires Node.js 20.19+ or 22.12+. The browser demo uses synthetic data and needs no Docker, database, or API key.
+Use Node.js 22.12 or later. From the repository root:
 
-```sh
+```bash
 npm --prefix frontend ci
 npm --prefix frontend run dev:demo
 ```
 
-Open [localhost:3000](http://localhost:3000).
+Open [localhost:3000](http://localhost:3000). The demo runs in the browser with synthetic charts and needs no Docker, database, or API key.
 
-1. **See an answer and its evidence.** On P-0042, choose “How did HbA1c change across the recorded labs?” Click an inline citation to focus its excerpt. Select **Download PDF** to export the answer.
-2. **Search a newly imported record.** Create a synthetic patient in the patient directory. In **Documents**, choose **Use sample lab panel**, paste synthetic text, or drop a UTF-8 TXT file (up to 32 KB). Review the extracted text and select **Save to chart**.
-3. **Follow a record through the workflow.** Choose **Ask about this record**, then **Search records**. The sample panel contains an HbA1c reading of 6.4%. Check the timeline or switch patients to see the record's chart boundaries.
+## Try the workflow
 
-The browser demo handles TXT import and local search. Demo additions are kept in tab session storage where available. Use synthetic records only.
+1. **Search a chart.** Open patient **P-0042** and select **How did creatinine change in early 2022?**
+2. **Verify the answer.** Select an inline citation to jump to its source excerpt. Open the cited record or download the answer as a PDF.
+3. **Search a document you add.** In **Documents**, use the sample lab panel or import a synthetic UTF-8 TXT file. Save to the chart, then select **Ask about this record**.
 
-## Screenshots
+![Cited answer with the supporting record excerpts shown alongside it](docs/screenshots/answer-with-evidence.jpg)
 
-![Patient search workspace](docs/screenshots/patient-search.jpg)
+[Patient timeline](docs/screenshots/timeline.jpg) � [Document import and text review](docs/screenshots/text-import.jpg)
 
-![Sample answer with linked source evidence](docs/screenshots/answer-with-evidence.jpg)
+## Architecture
 
-| Timeline | Synthetic TXT import | PDF export |
-| --- | --- | --- |
-| ![Patient timeline](docs/screenshots/timeline.jpg) | ![TXT import and review](docs/screenshots/text-import.jpg) | ![Cited clinical history PDF](docs/screenshots/pdf-export.jpg) |
-
-## Full-stack architecture
-
-| Layer | Responsibilities |
+| Layer | Role |
 | --- | --- |
-| React + Vite | Patient directory, chart search, timeline, document review, citations, and PDF export |
-| Express | JWT-protected APIs for patients, documents, queries, and audit events |
-| FastAPI | PyMuPDF extraction, Tesseract OCR, chunking, MiniLM embeddings, retrieval, and citation checks |
-| PostgreSQL 16 + pgvector | Patient and document metadata, audit events, and 384-dimensional embeddings |
+| React + Vite | Patient directory, timeline, document review, and cited answers |
+| Express | Patient, document, query, and audit APIs with JWT authentication |
+| FastAPI | Text extraction, OCR, embeddings, retrieval, and citation checks |
+| PostgreSQL + pgvector | Chart metadata, audit events, and patient-scoped vector search |
 
-The full stack supports PDFs, scanned images, and TXT through the backend ingestion API. It uses overlapping 500-word chunks and retrieves up to five passages within the requested patient and date range. Safety checks flag requests for diagnosis, prescriptions, dosage, treatment, or prognosis. The generation pipeline requires document/page citations and filters out sentences without accepted citations.
+**Full-stack development.** Copy `.env.example` to `.env`, then run `docker compose up --build`. The [frontend](http://localhost:3000), [Express API](http://localhost:5000), and [AI service docs](http://localhost:8000/docs) run locally. The AI service may download its embedding model on first use.
 
-### Run the full stack locally
+[Architecture notes](docs/architecture.md) � [API contract](docs/api_contract.md) � [Database schema](backend/src/db/init.sql)
 
-Start Docker Desktop, copy `.env.example` to `.env`, and run:
+MediQuery demonstrates historical record review with synthetic data. It has not been clinically validated.
 
-```sh
-docker compose up --build
-```
-
-The frontend is on [localhost:3000](http://localhost:3000). The Express API is on [localhost:5000](http://localhost:5000), and the FastAPI docs are on [localhost:8000/docs](http://localhost:8000/docs). The first AI-service run may need internet access to download the embedding model. Leave `ANTHROPIC_API_KEY` blank to use the backend's retrieval-based fallback.
-
-See [the architecture notes](docs/architecture.md), [API contract](docs/api_contract.md), and [database schema](backend/src/db/init.sql).
-
-
-MediQuery demonstrates historical record review using synthetic data. It has not been clinically validated.
