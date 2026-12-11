@@ -1,29 +1,48 @@
 # MediQuery
 
-**Search patient history and verify each answer against the source.** MediQuery brings a patient's timeline, documents, and cited answers into one workspace.
+**Search a patient's history and trace the answer to the original record.** MediQuery brings clinical timelines, document review, and citation-backed answers into one workspace. It helps users find a documented lab result, medication, or visit detail across a synthetic chart.
 
+[Run the demo](#run-the-demo) · [Try the walkthrough](#try-the-walkthrough) · [System architecture](#system-architecture) · [RAG pipeline](#retrieval-augmented-generation)
 
+![MediQuery answer panel beside two numbered record excerpts, each labeled with its source file, date, and page](docs/screenshots/answer-with-evidence.jpg)
+
+*An answer from the synthetic chart, with the supporting passages visible side by side.*
 
 ## Run the demo
 
-Use Node.js 22.12 or later. From the repository root:
+Use **Node.js 22.12+**. From the repository root:
 
 ```bash
 npm --prefix frontend ci
 npm --prefix frontend run dev:demo
 ```
 
-Open [localhost:3000](http://localhost:3000). The demo runs in the browser with synthetic charts and needs no Docker, database, or API key.
+Open [localhost:3000](http://localhost:3000). The browser demo starts with synthetic charts and requires no Docker, database, or API key.
 
-## Try the workflow
+## Try the walkthrough
 
-1. **Search a chart.** Open patient **P-0042** and select **How did creatinine change in early 2022?**
-2. **Verify the answer.** Select an inline citation to jump to its source excerpt. Open the cited record or download the answer as a PDF.
-3. **Search a document you add.** In **Documents**, use the sample lab panel or import a synthetic UTF-8 TXT file. Save to the chart, then select **Ask about this record**.
+| Step | What to try | What you’ll see |
+| --- | --- | --- |
+| **1. Search a chart** | Open **P-0042** and select **How did creatinine change in early 2022?** | A sample answer with two numbered source excerpts. |
+| **2. Verify the evidence** | Select an inline citation, then open the linked record. Use **Download PDF** to export the answer. | The matching passage is highlighted, with its source file, date, and page. |
+| **3. Add a record and ask again** | In **Documents**, select **Use sample lab panel** or import a synthetic UTF-8 TXT file. Choose **Save to chart**, then **Ask about this record**. | The demo searches the saved text and can show the sample panel's recorded HbA1c of **6.4%** with its source. |
 
-![Cited answer with the supporting record excerpts shown alongside it](docs/screenshots/answer-with-evidence.jpg)
+<details>
+<summary>More screenshots — chart search, timeline, and TXT import</summary>
 
-[
+**Chart search**
+
+![MediQuery workspace with patient navigation, date filters, and chart-specific example questions](docs/screenshots/patient-search.jpg)
+
+**Patient timeline**
+
+![Chronological clinical records with filters for labs, consultations, and imaging](docs/screenshots/timeline.jpg)
+
+**Document import**
+
+![Synthetic lab record text displayed for review in the TXT import form](docs/screenshots/text-import.jpg)
+
+</details>
 
 ## System architecture
 
@@ -57,7 +76,7 @@ flowchart LR
 1. **Check the request.** The service screens for diagnosis, prescribing, dosage, treatment, and prognosis requests before retrieval.
 2. **Retrieve within the chart.** The service embeds the question and applies the selected patient ID and optional date bounds in SQL. pgvector ranks the eligible chunks by cosine distance and returns up to **five** passages.
 3. **Generate from the evidence.** With an Anthropic API key, the service sends the retrieved passages and their source metadata to Claude. The local backend fallback builds a cited response from the top passage.
-4. **Validate citation references.** The post-processor keeps sentences whose `[document_id:page]` references resolve to retrieved passages. It returns the cited metadata and verbatim excerpts so reviewers can check the answer against the source. If no eligible evidence or valid cited sentences remain, the service returns **Not found in the available records**.
+4. **Validate citation references.** The post-processor keeps sentences whose `[document_id:page]` references resolve to retrieved passages. It returns the cited metadata and verbatim excerpts so reviewers can compare the answer with the source. This check validates the referenced document and page, while interpretation remains with the reviewer. If no eligible evidence or valid cited sentences remain, the service returns **Not found in the available records**.
 
 ## Demo and full-stack operation
 
