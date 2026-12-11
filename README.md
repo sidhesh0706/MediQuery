@@ -2,9 +2,7 @@
 
 **Search patient history and verify each answer against the source.** MediQuery brings a patient's timeline, documents, and cited answers into one workspace.
 
-![MediQuery workspace with patient navigation and chart-specific questions](docs/screenshots/patient-search.jpg)
 
-[Run the demo](#run-the-demo) � [Try the workflow](#try-the-workflow) � [Architecture](#system-architecture) · [RAG pipeline](#retrieval-augmented-generation)
 
 ## Run the demo
 
