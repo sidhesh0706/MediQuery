@@ -1,12 +1,10 @@
 # MediQuery
 
+![MediQuery workspace with patient navigation, date filters, and chart-specific example questions](docs/screenshots/patient-search.jpg)
+
 **Search a patient's history and trace the answer to the original record.** MediQuery brings clinical timelines, document review, and citation-backed answers into one workspace. It helps users find a documented lab result, medication, or visit detail across a synthetic chart.
 
 [Run the demo](#run-the-demo) · [Try the walkthrough](#try-the-walkthrough) · [System architecture](#system-architecture) · [RAG pipeline](#retrieval-augmented-generation)
-
-![MediQuery answer panel beside two numbered record excerpts, each labeled with its source file, date, and page](docs/screenshots/answer-with-evidence.jpg)
-
-*An answer from the synthetic chart, with the supporting passages visible side by side.*
 
 ## Run the demo
 
@@ -27,12 +25,12 @@ Open [localhost:3000](http://localhost:3000). The browser demo starts with synth
 | **2. Verify the evidence** | Select an inline citation, then open the linked record. Use **Download PDF** to export the answer. | The matching passage is highlighted, with its source file, date, and page. |
 | **3. Add a record and ask again** | In **Documents**, select **Use sample lab panel** or import a synthetic UTF-8 TXT file. Choose **Save to chart**, then **Ask about this record**. | The demo searches the saved text and can show the sample panel's recorded HbA1c of **6.4%** with its source. |
 
+![MediQuery answer panel beside two numbered record excerpts, each labeled with its source file, date, and page](docs/screenshots/answer-with-evidence.jpg)
+
+*An answer from the synthetic chart, with the supporting passages visible side by side.*
+
 <details>
-<summary>More screenshots — chart search, timeline, and TXT import</summary>
-
-**Chart search**
-
-![MediQuery workspace with patient navigation, date filters, and chart-specific example questions](docs/screenshots/patient-search.jpg)
+<summary>More screenshots — timeline and TXT import</summary>
 
 **Patient timeline**
 
