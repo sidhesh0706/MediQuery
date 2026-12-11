@@ -23,7 +23,7 @@ Open [localhost:3000](http://localhost:3000). The demo runs in the browser with 
 
 ![Cited answer with the supporting record excerpts shown alongside it](docs/screenshots/answer-with-evidence.jpg)
 
-[Patient timeline](docs/screenshots/timeline.jpg) � [Document import and text review](docs/screenshots/text-import.jpg)
+[
 
 ## System architecture
 
